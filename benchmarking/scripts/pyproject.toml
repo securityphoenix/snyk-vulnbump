@@ -17,7 +17,7 @@ analysis = [
 # Unit tests for the harness's own pure logic (plan parsing, collateral
 # classification, verdicts). These run without docker, a snyk token, or an
 # LLM key.
-dev = ["pytest>=8,<9"]
+dev = ["pytest>=8,<10"]
 
 [tool.uv]
 package = false
